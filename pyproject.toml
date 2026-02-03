@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "auto_fp8"
+version = "0.1.0"
+description = "FP8 quantization for Transformers."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "Neural Magic", email = "michael@neuralmagic.com"}
+]
+requires-python = ">=3.8"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "torch>=2.2",
+    "transformers",
+    "datasets",
+    "accelerate",
+    "tqdm",
+]
+
+[project.urls]
+Homepage = "https://github.com/neuralmagic/AutoFP8"
+Repository = "https://github.com/neuralmagic/AutoFP8"
+
+[tool.setuptools.packages.find]
+where = ["."]
